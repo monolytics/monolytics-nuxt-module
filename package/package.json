@@ -1,0 +1,38 @@
+{
+  "name": "@monolytics/nuxt",
+  "version": "0.1.0",
+  "description": "Monolytics session replay and surveys for Nuxt sites",
+  "keywords": [
+    "nuxt-module",
+    "nuxt",
+    "analytics",
+    "session-replay",
+    "surveys",
+    "monolytics"
+  ],
+  "homepage": "https://monolytics.app/integrations/nuxt/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monolytics/monolytics-nuxt-module.git",
+    "directory": "package"
+  },
+  "bugs": {
+    "url": "https://github.com/monolytics/monolytics-nuxt-module/issues"
+  },
+  "license": "MIT",
+  "author": "Monolytics <support@monolytics.app>",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "nuxt": ">=3.3.0"
+  }
+}
